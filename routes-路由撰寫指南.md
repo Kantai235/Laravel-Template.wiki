@@ -1,4 +1,4 @@
-1. `Route::group(array<string, string>)` 的陣列內容需要換行，並且每個屬性結尾都要附加 `,` 分號，範例：
+1. `Route::group(array<string, string>)` 的陣列內容一率換行，並且每個屬性結尾都要附加 `,` 分號，範例：
 ```php
 Route::group([
     'prefix' => 'admin',
